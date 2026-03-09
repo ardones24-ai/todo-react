@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* container styling */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000000ec;
+  font-family: Georgia, 'Times New Roman', Times, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+
+div {
+  background-color: #0000ff86;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+
+}
+
+/* h1 styling */
+h1 {
+  text-align: center;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+  font-size: 2em;
+  font-weight: 900;
+  border: 2px solid #444;
+  border-radius: 6px;
+}
+/* p styling */
+p {
+  background-color: aliceblue;
+  border-radius: 4px;
+  text-align: center;
+  color: #444;
+  font-weight: 600;
+  margin: 20px 0 10px 0;
+  padding: 4px;
+  border: 2px solid #444;
+}
+
+/* input styling */
+input.container {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  margin-bottom: 15px;
+  font-size: 1em;
+  outline: none;
+  background-color: #1a1a1a;
+  color: #fff;
+  border: 2px solid #444;
+}
+
+input.container::placeholder {
+  color: #777;
+}
+
+/* addBtn styling */
+button.addBtn {
+  width: 100%;
+  padding: 12px;
+  background-color: #777;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid #444;
+}
+
+
+button.addBtn:hover {
+  background-color: rgb(113, 113, 119);
+  transform: scale(1.02);
+}
+
+
+/* li styling */
+li {
+  background-color: #1a1a1a;
+  padding: 5px 15px;
+  margin: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #777;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: 2px solid #444;
+}
+
+/* span styling */
+li button {
+  background-color:#777;
+  border: none;
+  border-radius: 4px;
+  padding: 5px 10px;
+  font-weight: bold;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+li button:hover {
+  background-color:#777;
+  transform: scale(1.05);
+}
+
